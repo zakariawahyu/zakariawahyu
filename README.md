@@ -36,14 +36,14 @@
   </ul>
 </ul>
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C552%20hrs%2022%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C690%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-96%20hrs%207%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-124%20hrs%2034%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2083 commits        ██████████████████░░░░░░░   73.14 % 
+🌞 Morning                2084 commits        ██████████████████░░░░░░░   73.15 % 
 🌆 Daytime                303 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
 🌃 Evening                280 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.83 % 
 🌙 Night                  182 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
@@ -52,12 +52,12 @@
 
 ```text
 Monday                   350 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
-Tuesday                  442 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
-Wednesday                448 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
-Thursday                 416 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
+Tuesday                  442 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+Wednesday                448 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
+Thursday                 416 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.60 % 
 Friday                   407 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-Saturday                 467 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
-Sunday                   318 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.17 % 
+Saturday                 467 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
+Sunday                   319 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
 ```
 
 
@@ -67,35 +67,34 @@ Sunday                   318 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 🔥 Editors: 
-GoLand                   20 hrs 16 mins      ███████████████████████░░   92.21 % 
-VS Code                  58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
-OMP                      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
+GoLand                   3 hrs 53 mins       █████████████████████░░░░   83.97 % 
+OMP                      41 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
+VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 
 💻 Operating System: 
-Linux                    21 hrs 58 mins      █████████████████████████   100.00 % 
+Linux                    4 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 47 mins (8.18%)
+⏱ AI Coding Time: 1 hr 44 mins (37.56%)
 
-✍️ 406 lines written by AI, 1,160 lines written by hand (25.93% AI-written)
+✍️ 0 lines written by AI, 1,354 lines written by hand (0.0% AI-written)
 
-🔤 20,770,124 Input Tokens, 135,859 Output Tokens
+🔤 23,240,090 Input Tokens, 165,098 Output Tokens
 
-💵 $46.72 Estimated AI Cost This Week
+💵 $72.20 Estimated AI Cost This Week
 
-🧠 206 AI Sessions, 17 AI Prompts
+🧠 182 AI Sessions, 9 AI Prompts
 
-Gemini                   266 lines           ████████████████░░░░░░░░░   65.52 % 
-DeepSeek                 140 lines           █████████░░░░░░░░░░░░░░░░   34.48 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 25.93% of written lines came from AI
-📝 Concise Prompter — average 310 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 80 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
-🔍 Hands-On Reviewer — 99.63% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Go** 
