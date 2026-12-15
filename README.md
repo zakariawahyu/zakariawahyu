@@ -43,21 +43,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2084 commits        ██████████████████░░░░░░░   73.15 % 
-🌆 Daytime                303 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
-🌃 Evening                280 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.83 % 
+🌞 Morning                2084 commits        ██████████████████░░░░░░░   73.12 % 
+🌆 Daytime                303 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
+🌃 Evening                281 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
 🌙 Night                  182 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   350 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
+Monday                   351 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
 Tuesday                  442 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
 Wednesday                448 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
 Thursday                 416 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.60 % 
-Friday                   407 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+Friday                   407 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.28 % 
 Saturday                 467 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
-Sunday                   319 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Sunday                   319 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
 ```
 
 
@@ -67,34 +67,16 @@ Sunday                   319 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 🔥 Editors: 
-GoLand                   3 hrs 53 mins       █████████████████████░░░░   83.97 % 
-OMP                      41 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
-VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
+GoLand                   35 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    4 hrs 38 mins       █████████████████████████   100.00 % 
+Linux                    35 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 44 mins (37.56%)
-
-✍️ 0 lines written by AI, 1,354 lines written by hand (0.0% AI-written)
-
-🔤 23,240,090 Input Tokens, 165,098 Output Tokens
-
-💵 $72.20 Estimated AI Cost This Week
-
-🧠 182 AI Sessions, 9 AI Prompts
-
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 80 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Go** 
